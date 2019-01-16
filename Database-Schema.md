@@ -29,24 +29,46 @@ Welcome to the OpenBasil wiki!
 
 ## Reservations
 
-| Column Name      | Data Type | Details               |
-|------------------|-----------|-----------------------|
-| id               | integer   | not null, primary key |
-| user_id          | integer   | not null, indexed     |
-| restaurant_id    | integer   | not null, indexed     |
-| reservation_time | time      | not null              |
-| reservation_date | date      | not null              |
-| created_at       | datetime  | not null              |
-| updated_at       | datetime  | not null              |
-
+| Column Name      | Data Type | Details                        |
+|------------------|-----------|--------------------------------|
+| id               | integer   | not null, primary key          |
+| user_id          | integer   | not null, indexed, foreign key |
+| restaurant_id    | integer   | not null, indexed, foreign key |
+| reservation_time | time      | not null                       |
+| reservation_date | date      | not null                       |
+| created_at       | datetime  | not null                       |
+| updated_at       | datetime  | not null                       |
 
 ## Reviews
 
-| Column Name   | Data Type | Details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| user_id       | integer   | not null, indexed     |
-| restaurant_id | integer   | not null, indexed     |
-| body          | string    | not null              |
-| created_at    | datetime  | not null              |
-| updated_at    | datetime  | not null              |
+| Column Name   | Data Type | Details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| user_id       | integer   | not null, indexed, foreign key |
+| restaurant_id | integer   | not null, indexed, foreign key |
+| body          | string    | not null, indexed              |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
+
+
+## Ratings
+
+| Column Name   | Data Type | Details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| user_id       | integer   | not null, indexed, foreign key |
+| restaurant_id | integer   | not null, indexed, foreign key |
+| review_id     | integer   | not null, indexed, foreign key |
+| rating        | integer   | not null, indexed              |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
+
+## Favorites
+
+| Column Name   | Data Type | Details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| user_id       | integer   | not null, indexed, foreign key |
+| restaurant_id | integer   | not null, indexed, foreign key |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
