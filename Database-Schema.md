@@ -29,6 +29,9 @@ Welcome to the OpenBasil wiki!
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
+* index on name
+* index on category
+
 ## Reservations
 
 | Column Name      | Data Type | Details                        |
@@ -41,6 +44,9 @@ Welcome to the OpenBasil wiki!
 | created_at       | datetime  | not null                       |
 | updated_at       | datetime  | not null                       |
 
+* index on user_id
+* index on restaurant_id
+
 ## Reviews
 
 | Column Name   | Data Type | Details                        |
@@ -52,6 +58,9 @@ Welcome to the OpenBasil wiki!
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
+* index on user_id
+* index on restaurant_id
+* index on body
 
 ## Ratings
 
@@ -65,6 +74,11 @@ Welcome to the OpenBasil wiki!
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
+* index on user_id
+* index on restaurant_id
+* index on review_id
+* index on rating
+
 ## Favorites
 
 | Column Name   | Data Type | Details                        |
@@ -74,3 +88,6 @@ Welcome to the OpenBasil wiki!
 | restaurant_id | integer   | not null, indexed, foreign key |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
+
+* index on user_id
+* index on restaurant_id
