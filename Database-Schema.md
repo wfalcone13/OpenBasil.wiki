@@ -38,3 +38,15 @@ Welcome to the OpenBasil wiki!
 | reservation_date | date      | not null              |
 | created_at       | datetime  | not null              |
 | updated_at       | datetime  | not null              |
+
+
+## Reviews
+
+| Column Name   | Data Type | Details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| user_id       | integer   | not null, indexed     |
+| restaurant_id | integer   | not null, indexed     |
+| body          | string    | not null              |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
