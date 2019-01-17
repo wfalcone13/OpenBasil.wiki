@@ -26,6 +26,7 @@ Welcome to the OpenBasil wiki!
 | id          | integer   | not null, primary key |
 | name        | string    | not null, indexed     |
 | category    | string    | not null, indexed     |
+| location    | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -56,6 +57,7 @@ Welcome to the OpenBasil wiki!
 | user_id       | integer   | not null, indexed, foreign key |
 | restaurant_id | integer   | not null, indexed, foreign key |
 | body          | string    | not null, indexed              |
+| stars         | integer   |                                |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
