@@ -2,13 +2,12 @@
 
 
 
+### 1.) Hosting on Heroku (Time Range)
 
-### 1.) New account creation, login, and guest/demo login . (Time Range)
+### 2.) New account creation, login, and guest/demo login . (Time Range)
  * Users can sign up, sign in, log out
  * Users can use a demo login to try the site
  * Users can't use certain features without logging in (creating chirps & likes)
-
-###  2.) Hosting on Heroku (Time Range)
 
 ###  3.) Create and search restaurants (Time Range)
  * Users can search restaurants by name, category, rating, location
