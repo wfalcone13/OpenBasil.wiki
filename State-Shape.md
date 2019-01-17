@@ -50,11 +50,12 @@
      errors: {
       
        login: ["Incorrect username/password combination"],
+       booking: ["Time does not exist", "Party size not available"]
      
       },
 
      
-     session: {currentUserId: number}
+     session: {currentUserId: 5}
 
 }
 
