@@ -17,7 +17,9 @@
 
 ###  4.) Reservations (1/28 : 2 days)
  * Users can book reservations
- * Users can select how many
+ * Users can select how many are in party
+ * Users can delete a reservation
+ * Users can edit/update a reservation time, party size
 
 ###  5.) Ratings/reviews (1/30: 2 days)
  * Users can leave reviews
