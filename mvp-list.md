@@ -7,7 +7,7 @@
 ### 2.) New account creation, login, and guest/demo login . (Time Range)
  * Users can sign up, sign in, log out
  * Users can use a demo login to try the site
- * Users can't use certain features without logging in (creating chirps & likes)
+ * Users can't use certain features without logging in (booking a reservation)
 
 ###  3.) Create and search restaurants (Time Range)
  * Users can search restaurants by name, category, rating, location
