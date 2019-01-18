@@ -10,7 +10,10 @@
  * Users can't use certain features without logging in (booking a reservation)
 
 ###  3.) Create and search restaurants (1/26 : 2 days)
- * Users can search restaurants by name, category, rating, location
+ * Users search with: date, time, party size
+ * Users can input location, name or category to find restaurant
+ * List of restaurants that match input are returned 
+ * Users have ability to select from list for more info or book a time directly
 
 ###  4.) Reservations (1/28 : 2 days)
  * Users can book reservations
