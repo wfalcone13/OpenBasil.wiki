@@ -2,27 +2,25 @@
 
 
 
-### 1.) Hosting on Heroku (Time Range)
+### 1.) Hosting on Heroku (1/22 : 1 day)
 
-### 2.) New account creation, login, and guest/demo login . (Time Range)
+### 2.) New account creation, login, and guest/demo login . (1/24 : 2 days)
  * Users can sign up, sign in, log out
  * Users can use a demo login to try the site
  * Users can't use certain features without logging in (booking a reservation)
 
-###  3.) Create and search restaurants (Time Range)
+###  3.) Create and search restaurants (1/26 : 2 days)
  * Users can search restaurants by name, category, rating, location
 
-
-###  4.) Reservations (Time Range)
+###  4.) Reservations (1/28 : 2 days)
  * Users can book reservations
  * Users can select how many
 
-###  5.) Ratings/reviews (Time Range)
+###  5.) Ratings/reviews (1/30: 2 days)
  * Users can leave reviews
  * Users can leave numbered ratings
 
-###  6.) Discover/explore (Time Range)
- * Users can use map to find restaurants
- * Users can find similar restaurants
+###  6.) Favorites (1/31 : 1 day)
+ * Users can add a restaurant to a list of favorites
 
-###  7.) Production README (Time Range)
+###  7.) Production README (2/1 : 1 Day)
