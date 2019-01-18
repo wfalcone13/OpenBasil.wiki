@@ -16,8 +16,8 @@
  * Users will be able to click into restaurant from returned list
 
 ###  4.) Reservations (1/28 : 2 days)
- * Users can book reservations
- * Users can select how many are in party
+ * Users book reservation time and date
+ * Reservation take a number for party size
  * Users can delete a reservation
  * Users can edit/update a reservation time, party size
 
