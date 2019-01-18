@@ -9,11 +9,11 @@
  * Users can use a demo login to try the site
  * Users can't use certain features without logging in (booking a reservation)
 
-###  3.) Create and search restaurants (1/26 : 2 days)
- * Users search with: date, time, party size
- * Users can input location, name or category to find restaurant
- * List of restaurants that match input are returned 
- * Users have ability to select from list for more info or book a time directly
+###  3.) Search restaurants (1/26 : 2 days)
+ * Users can search by name
+ * Search will need to return a list of restaurants that match entered string
+ * Search will need to return list of restaurants that contain substring of search
+ * Users will be able to click into restaurant from returned list
 
 ###  4.) Reservations (1/28 : 2 days)
  * Users can book reservations
