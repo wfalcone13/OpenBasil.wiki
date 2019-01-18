@@ -26,6 +26,9 @@
  * Users can leave numbered ratings
 
 ###  6.) Favorites (1/31 : 1 day)
- * Users can add a restaurant to a list of favorites
+ * Users have a list of favorite restaurants 
+ * Users can add/remove to the favorite list
+ * Users can book from the favorite list 
+ * Favorite list keeps track of home many reservations users has had there
 
 ###  7.) Production README (2/1 : 1 Day)
