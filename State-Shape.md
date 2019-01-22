@@ -12,6 +12,7 @@
            review_star: 5,
            review_count: 100,
            reservations_booked_today: 12
+           review_id: [1,2,3,4]
          },
          2: { 
            id: 2
@@ -21,6 +22,7 @@
            review_star: 5,
            review_count: 100,
            reservations_booked_today: 20
+           review_id: [11,21,31,41]
          },
          3: { 
            id: 3
@@ -30,15 +32,34 @@
            review_star: 5,
            review_count: 50,
            reservations_booked_today: 20
+           review_id: [1,2,3,4]
+
          }  
       },
       user: {
         5: {
          id: 5,
          name: 'william'
+         res_ids: [122,123,124]
+         sav_ids: [125,126,128]
         } 
-      }  
+      } 
 
+      reviews: {
+          1:{   
+           id: 1,
+           user_id: 5,
+           restaurant_id: 3,
+           body: 'this is a review!,
+           stars: 4
+         }
+          2:{   
+           id: 2,
+           user_id: 5,
+           restaurant_id: 2,
+           body: 'this is a review!,
+           stars: 4
+         }
      },
 
      ui: {
