@@ -4,7 +4,7 @@
 * GET / StaticPagesController#root
 ## API Endpoints
 ### users
-* GET /api/users - returns the user information of displayed 
+* GET /api/users - returns the user information 
 * POST /api/users - sign up
 ### session
 * POST /api/session - log in
