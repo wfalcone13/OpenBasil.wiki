@@ -1,7 +1,5 @@
 # State Shape
-{
-
-     
+{    
       entities: {
       restaurants: {
          1: { 
@@ -77,7 +75,6 @@
 
      
      session: {currentUserId: 5}
-
 }
 
 
