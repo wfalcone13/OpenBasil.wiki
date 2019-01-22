@@ -44,7 +44,7 @@ Welcome to the OpenBasil wiki!
 | restaurant_id    | integer   | not null, indexed, foreign key |
 | reservation_time | time      | not null                       |
 | reservation_date | date      | not null                       |
-| reservation_num  | integer   |                                |  
+| reservation_num  | integer   | not null                       |  
 | created_at       | datetime  | not null                       |
 | updated_at       | datetime  | not null                       |
 
@@ -67,17 +67,6 @@ Welcome to the OpenBasil wiki!
 * index on restaurant_id
 * index on body
 
-## Ratings
-
-| Column Name   | Data Type | Details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| user_id       | integer   | not null, indexed, foreign key |
-| restaurant_id | integer   | not null, indexed, foreign key |
-| review_id     | integer   | not null, indexed, foreign key |
-| rating        | integer   | not null, indexed              |
-| created_at    | datetime  | not null                       |
-| updated_at    | datetime  | not null                       |
 
 * index on user_id
 * index on restaurant_id
