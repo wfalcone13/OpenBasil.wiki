@@ -1,7 +1,7 @@
 # State Shape
 
-{
-      
+
+{     
       entities: {
       restaurants: {
          1: { 
