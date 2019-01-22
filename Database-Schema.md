@@ -73,7 +73,7 @@ Welcome to the OpenBasil wiki!
 * index on review_id
 * index on rating
 
-## Favorites
+## Saved
 
 | Column Name   | Data Type | Details                        |
 |---------------|-----------|--------------------------------|
