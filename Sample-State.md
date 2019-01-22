@@ -9,7 +9,7 @@
          1: { 
            id: 1
            name: 'Emmy Squared',
-           category: 'pizza',
+           category_id: '1',
            location: 'east village',
            review_star: 5,
            review_count: 100,
@@ -19,7 +19,7 @@
          2: { 
            id: 2
            name: 'lilia',
-           category: 'pasta',
+           category_id: '2',
            location: 'williamsburg',
            review_star: 5,
            review_count: 100,
@@ -29,7 +29,7 @@
          3: { 
            id: 3
            name: 'naked dog',
-           category: 'northern italian',
+           category_id: '3',
            location: 'green point',
            review_star: 5,
            review_count: 50,
