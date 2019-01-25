@@ -28,7 +28,7 @@ Welcome to the OpenBasil wiki!
 | name        | string    | not null, indexed     |
 | category    | string    | not null, indexed     |
 | long        | decimal   | not null              |
-| lad         | decimal   | 
+| lad         | decimal   | not null              |
 | location    | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
