@@ -45,7 +45,7 @@ Welcome to the OpenBasil wiki!
 | restaurant_id    | integer   | not null, indexed, foreign key |
 | reservation_time | time      | not null                       |
 | reservation_date | date      | not null                       |
-| reservation_num  | integer   | not null                       |  
+| seating_number   | integer   | not null                       |  
 | created_at       | datetime  | not null                       |
 | updated_at       | datetime  | not null                       |
 
